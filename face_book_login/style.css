@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display:flex;
+}
+.img{
+    width: 50vw;
+    height: 100vh;
+    position: absolute;
+    filter:brightness(0.6);
+}
+.div{
+    width: 200px;
+    height: 400px;
+    position: relative;
+    margin-left: 20px;
+    padding: 20px;
+    margin-top: -570px;
+    margin-left: 250px;
+    text-align: center;
+}
+.fb-qr{
+    width: 200px;
+    height: 200px;
+    margin-top: 15px;
+}
+.h2-msg{
+    color: white;
+    font-size: 16px;
+    margin-right: 8px;
+}
+.h1-msg{
+    color:white;
+    font-size: 22px;
+    margin-top:20px;
+}
+.para{
+    color: white;
+    margin-top: 10px;
+
+}
+.logo{
+    width: 50px;
+    height: 50px;
+    margin-left: 25vw;
+    margin-top: 80px;
+
+}
+.head{
+    font-size: 20px;
+    margin-left: 21vw;
+}
+.div-2{
+    width: 50vw;
+    margin-left: 50vw;
+    height: 690px;
+    margin-top: 5vh; 
+
+}
+form{
+    margin-left: 90px;
+}
+input{
+    padding: 20px;
+    width: 500px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 3vw;
+    border: 0.5px solid gray;
+}
+
+.btn-login{
+    border-radius: 40px;
+    margin-left: 50px;
+    padding: 10px;
+    background-color: #1877F2;
+    width: 540px;
+    border: none;
+    color: white;
+}
+.a1{
+    margin-left: 250px;
+}
+.btn-new{
+    border-radius: 40px;
+    margin-left: 50px;
+    padding: 12px;
+    background-color: white;
+    width: 540px;
+    border-color: #1877F2;
+    color: #1877F2;
+    font-weight: 600;
+}
+.meta-logo{
+    margin-left: 360px;
+    width: 80px;
+}

@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-padding-top: 100px;
+}
+body{
+    background-color: #E7B97F;
+}
+ nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            position: fixed;
+            width: 100vw;
+            background-color: #E7B97F;
+        }
+        .brand{
+            height: 80px;
+            width: 80px;
+    
+        }
+        .navbar-brand{
+            text-decoration: none;
+            color:burlywood;
+            font-size:25px;
+            font-weight: 900;
+            position: relative;
+            top:-10px;
+        }
+        .nav-item{
+            display: inline;
+            margin-left: 20px;
+        }
+        .nav-link{
+            text-decoration: none;
+            color:brown;
+            font-weight: 900;
+        }
+        .navbar-nav{
+            margin-top: 30px;
+        }
+        .navbar-text{
+            position: absolute;
+            top:35px;
+            width: 200px;
+        }
+        .hero>img{
+            width: 100vw;
+            height: 100vh;
+            margin: 10px 0px;
+        }
+        .hero{
+            width:100vw;
+            height:100vh;
+        }
+        
+        body{
+            overflow-x: hidden;
+        }
+        .card{
+            width:200px;
+            border:1px solid lightgray;
+            padding: 10px;
+            background-color: #CCBB9B;
+    
+        }
+        .about-img{
+            width: 50vw;
+            height: 60vh;
+        }
+        .about-h1{
+            font-size: 30px;
+            color: black;
+            margin-top: 20px;
+            margin-left: 30px;
+
+        }
+        .about-p{
+            padding: 10px;
+            font-size: 20px;
+            margin: 10px;
+            width: 50vw;
+            text-align: justify;
+        }
+        
+    
+        .about{
+            display: flex;
+        }
+
+        
+        .card-footer{
+            padding: 10px;
+            button{
+                background-color: transparent;
+                border:1px solid brown;
+                padding:10px;
+                border-radius: 10px;
+                margin-left: 40px;
+            }
+            
+        }
+        .fa-heart{
+            color:brown;
+             }
+        .card-body>p{
+            text-align: justify;
+        }
+        .card-header>h3{
+            text-align: center;
+            padding: 10px;
+        }
+        .card-img{
+            width: 200px;
+            height: 160px;
+        }
+        .menu-section{
+            height: 100vh;
+            background-color: #26ce56;
+        }
+        .menu{
+            display: flex;
+            justify-content: space-around;
+    
+        }
+        .bs{
+            margin-left: 30px;
+        }
+        .gallery{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 10px;
+            margin-left: 20px;
+        }
+        .gallery>img{
+            width: 300px;
+            padding: 10px;
+            margin: 10px;
+        }
+        footer{
+            background-color: black;
+            color:burlywood;
+            padding:10px;
+            margin: 0px;
+            display: flex;
+            justify-content: flex-end;
+        }
+        
